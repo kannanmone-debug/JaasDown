@@ -1,0 +1,6 @@
+{
+  "name": "JAAS DOWNLOAD PRO",
+  "description": "Professional Android Download Manager inspired by IDM and ADM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

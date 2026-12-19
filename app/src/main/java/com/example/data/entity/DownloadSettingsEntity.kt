@@ -1,0 +1,71 @@
+package com.example.data.entity
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "download_settings")
+data class DownloadSettingsEntity(
+  @PrimaryKey val id: Int = 1,
+  val maxSimultaneousDownloads: Int = 3,
+  val defaultConnectionCount: Int = 4,
+  val wifiOnly: Boolean = false,
+  val autoRetry: Boolean = true,
+  val retryInterval: Int = 5,
+  val speedLimit: Long = 0L,
+  val defaultDownloadDirectory: String = "",
+  // Phase 8 additions
+  val mobileDataAllowed: Boolean = true,
+  val pauseOnMeteredNetwork: Boolean = false,
+  val autoResumeOnNetworkRecovery: Boolean = true,
+  val perDownloadSpeedLimit: Long = 0L,
+  val speedDisplayUnit: String = "AUTO",
+  val schedulerEnabled: Boolean = false,
+  val scheduledStartDelayMinutes: Int = 0,
+  val defaultPriority: Int = 0,
+  val autoQueueDownloads: Boolean = true,
+  val duplicateUrlWarning: Boolean = true,
+  val fileNameConflictPolicy: String = "RENAME",
+  val autoCategorizeFiles: Boolean = true,
+  val completionAction: String = "NOTIFY",
+  val notificationsEnabled: Boolean = true,
+  val completionSoundEnabled: Boolean = true,
+  val isDarkMode: Boolean = false,
+  val languageCode: String = "en",
+  val confirmBeforeDelete: Boolean = true,
+  // Phase 8.5 BitTorrent & Seeding settings
+  val torrentDownloadLimitBps: Int = 0,
+  val torrentUploadLimitBps: Int = 0,
+  val torrentAutoSeed: Boolean = true,
+  val torrentDefaultStopRatio: Float = 0f,
+  val torrentDefaultStopMinutes: Long = 0L,
+  val torrentDhtEnabled: Boolean = true,
+  val storageUri: String = "",
+  val storageDisplayName: String = "",
+  // Advanced Dynamic Theme Customization
+  val themeMode: String = "SINGLE",
+  val primaryColorHex: String = "#4B0082",
+  val secondaryColorHex: String = "#6B2EB8",
+  val glassTransparency: Float = 0.15f,
+  val backgroundBlur: Float = 12f,
+  val glassBorderIntensity: Float = 0.32f,
+  val backgroundTintIntensity: Float = 0.0f,
+  val accentSaturation: Float = 1.0f,
+  val accentVibrance: Float = 1.0f,
+  val adaptiveGlassAccent: Boolean = true,
+  val glassStylePreset: String = "FROSTED_SILK",
+  val customGlassProfilesJson: String = "[]",
+  val glassComponentOverridesJson: String = "{}",
+  val glassGlowEnabled: Boolean = true,
+  val glassGlowStrength: Float = 0.65f,
+  val glassReflectionEnabled: Boolean = true,
+  val glassReflectionIntensity: Float = 0.36f,
+  val glassCornerRadiusDp: Float = 24f,
+  val glassReducedEffects: Boolean = false,
+  val glassHighContrastEnabled: Boolean = false,
+  val activeCustomGlassProfileId: String = "",
+  // Advanced File Manager settings (Task 7)
+  val fileManagerViewMode: String = "LIST",
+  val pinnedFoldersJson: String = "[]",
+  val scanExclusionsJson: String = "[]",
+  val showHiddenFiles: Boolean = false
+)

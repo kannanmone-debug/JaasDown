@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">JAAS ഡൗൺലോഡ് പ്രോ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_downloads">ഡൗൺലോഡുകൾ</string>
+    <string name="nav_browser">ബ്രൗസർ</string>
+    <string name="nav_files">ഫയലുകൾ</string>
+    <string name="nav_settings">ക്രമീകരണങ്ങൾ</string>
+
+    <!-- Dashboard & Downloads -->
+    <string name="current_speed_label">നിലവിലെ വേഗത</string>
+    <string name="total_storage_label">ആകെ സംഭരണം</string>
+    <string name="active_label">സജീവം</string>
+    <string name="completed_label">പൂർത്തിയായി</string>
+    <string name="failed_label">പരാജയപ്പെട്ടു</string>
+    <string name="downloads_manager_title">ഡൗൺലോഡ് മാനേജർ</string>
+    <string name="no_active_downloads">സജീവ ഡൗൺലോഡുകളില്ല</string>
+    <string name="duplicate_url_title">ഒരേ ഡൗൺലോഡ് ലിങ്ക്</string>
+    <string name="duplicate_url_message">ഈ ലിങ്ക് ഇതിനകം ക്യൂവിലുണ്ട് (%1$s). വീണ്ടും ഡൗൺലോഡ് ചെയ്യണോ?</string>
+    <string name="download_anyway">വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">ക്രമീകരണങ്ങളും മുൻഗണനകളും</string>
+    <string name="section_general">പൊതുവായവ</string>
+    <string name="section_download">ഡൗൺലോഡ് ക്രമീകരണങ്ങൾ</string>
+    <string name="section_network">നെറ്റ്‌വർക്ക്</string>
+    <string name="section_speed">വേഗത നിയന്ത്രണം</string>
+    <string name="section_scheduler">ഷെഡ്യൂളർ</string>
+    <string name="section_storage">സംഭരണം</string>
+    <string name="section_notifications">അറിയിപ്പുകൾ</string>
+    <string name="section_appearance">ദൃശ്യഭംഗി</string>
+    <string name="section_language">ഭാഷ</string>
+    <string name="section_privacy_security">സ്വകാര്യതയും സുരക്ഷയും</string>
+    <string name="section_about">വിവരം</string>
+
+    <string name="amoled_dark_mode">AMOLED ഡാർക്ക് മോഡ്</string>
+    <string name="language_english">English (ഇംഗ്ലീഷ്)</string>
+    <string name="language_malayalam">മലയാളം</string>
+    <string name="reset_settings">എല്ലാ ക്രമീകരണങ്ങളും പുനഃസജ്ജമാക്കുക</string>
+    <string name="export_settings">ബാക്കപ്പ് JSON എക്സ്പോർട്ട്</string>
+    <string name="import_settings">ബാക്കപ്പ് JSON ഇംപോർട്ട്</string>
+</resources>

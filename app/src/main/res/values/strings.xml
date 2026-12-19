@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">JAAS Download Pro</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_scheduler">Scheduler</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_social_media">Media Grabber</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard & Downloads -->
+    <string name="current_speed_label">Current speed</string>
+    <string name="total_storage_label">Total storage</string>
+    <string name="active_label">Active</string>
+    <string name="completed_label">Completed</string>
+    <string name="failed_label">Failed</string>
+    <string name="downloads_manager_title">Downloads</string>
+    <string name="no_active_downloads">No active downloads</string>
+    <string name="duplicate_url_title">Duplicate Download URL</string>
+    <string name="duplicate_url_message">This URL is already in your active queue (%1$s). Do you want to queue another copy?</string>
+    <string name="download_anyway">Download Anyway</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="section_general">General</string>
+    <string name="section_download">Download Settings</string>
+    <string name="section_network">Network</string>
+    <string name="section_speed">Speed Control</string>
+    <string name="section_scheduler">Scheduler</string>
+    <string name="section_storage">Storage</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_language">Language</string>
+    <string name="section_privacy_security">Privacy &amp; Security</string>
+    <string name="section_about">About</string>
+
+    <string name="amoled_dark_mode">AMOLED Dark Mode</string>
+    <string name="language_english">English</string>
+    <string name="language_malayalam">മലയാളം (Malayalam)</string>
+    <string name="reset_settings">Reset All Settings</string>
+    <string name="export_settings">Export Backup JSON</string>
+    <string name="import_settings">Import Backup JSON</string>
+</resources>
